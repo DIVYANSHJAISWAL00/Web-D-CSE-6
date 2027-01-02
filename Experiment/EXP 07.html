@@ -3,37 +3,45 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Simple Navigation Menu</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Display Properties</title>
     <link rel="stylesheet" href="EXP 07.css">
 </head>
 <body>
 
-<!-- Block Example -->
-<header>
-    My <span>Website</span> Navigation
-</header>
+    <header>
+        <h1>CSS Display Properties</h1>
+        <p>This is a <span>block and inline</span> example.</p>
+    </header>
 
-<!-- Inline-block Example -->
-<nav class="inline-block-menu">
-    <ul>
-        <li><a href="#">Home</a></li>
-        <li><a href="#">About</a></li>
-        <li><a href="#">Services</a></li>
-        <li><a href="#">Contact</a></li>
-    </ul>
-</nav>
+    <main>
+        <h2>1. Inline-Block Navigation</h2>
 
-<!-- Float + Clear Example -->
-<nav class="float-menu">
-    <ul>
-        <li><a href="#">Dashboard</a></li>
-        <li><a href="#">Profile</a></li>
-        <li><a href="#">Messages</a></li>
-        <li><a href="#">Logout</a></li>
-    </ul>
+        <nav class="inline-block-menu">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
 
-    <div class="clear"></div>
-</nav>
+        <h2>2. Float Navigation</h2>
+
+        <nav class="float-menu">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+            </ul>
+        </nav>
+
+        <div class="clear"></div>
+
+        <h2>3. Clear Property</h2>
+        <p>This paragraph appears below the floated navigation.</p>
+
+    </main>
 
 </body>
 </html>
