@@ -1,88 +1,87 @@
 
 <!DOCTYPE html>
-<html>
+<html lang="en">
+
 <head>
-    <title>College Timetable</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Room Booking Form</title>
 </head>
+
 <body>
 
-<table border="1" align="center" cellpadding="8" cellspacing="0">
+    <h1 align="center">Hotel Room Booking Form</h1>
 
-    <caption>College Timetable - CSE Department</caption>
+    <form action="#" method="post" align="center">
 
-    <tr>
-        <th>Day / Time</th>
-        <th>9:00 - 10:00</th>
-        <th>10:00 - 11:00</th>
-        <th>11:00 - 12:00</th>
-        <th>12:00 - 1:00</th>
-        <th>1:00 - 2:00</th>
-        <th>2:00 - 3:00</th>
-        <th>3:00 - 4:00</th>
-    </tr>
+        <!-- Personal Information -->
+        <h2>Personal Information</h2>
 
-    <tr>
-        <th>Monday</th>
-        <td rowspan="2">Mathematics</td>
-        <td>English</td>
-        <td rowspan="3">Physics</td>
-        <td>Break</td>
-        <td colspan="2">Computer Lab</td>
-        <td>Sports</td>
-    </tr>
+        <label for="fullname">Full Name:</label>
+        <input type="text" id="fullname" name="fullname"
+               placeholder="Enter your full name" required>
+        <br><br>
 
-    <tr>
-        <th>Tuesday</th>
-        <td>C Programming</td>
-        <td>Break</td>
-        <td colspan="2">Electronics Lab</td>
-        <td>Library</td>
-    </tr>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email"
+               placeholder="Enter your email" required>
+        <br><br>
 
-    <tr>
-        <th>Wednesday</th>
-        <td>Mathematics</td>
-        <td>English</td>
-        <td>Break</td>
-        <td>Computer Networks</td>
-        <td colspan="2">
-            <!-- Nested Table Example -->
-            <table border="1" cellpadding="5" cellspacing="0">
-                <tr>
-                    <th colspan="2">Lab Details</th>
-                </tr>
-                <tr>
-                    <td>Batch A</td>
-                    <td>DBMS Lab</td>
-                </tr>
-                <tr>
-                    <td>Batch B</td>
-                    <td>OS Lab</td>
-                </tr>
-            </table>
-        </td>
-    </tr>
+        <label for="phone">Phone:</label>
+        <input type="tel" id="phone" name="phone"
+               placeholder="Enter phone number"
+               pattern="[0-9]{10}" maxlength="10" required>
+        <br><br>
 
-    <tr>
-        <th>Thursday</th>
-        <td colspan="2">Workshop</td>
-        <td>Physics</td>
-        <td>Break</td>
-        <td>Mathematics</td>
-        <td>English</td>
-        <td>Seminar</td>
-    </tr>
+        <!-- Booking Details -->
+        <h2>Booking Details</h2>
 
-    <tr>
-        <th>Friday</th>
-        <td>Computer Networks</td>
-        <td>English</td>
-        <td>Physics</td>
-        <td>Break</td>
-        <td colspan="3">Project Work</td>
-    </tr>
+        <label for="checkin">Check-in Date:</label>
+        <input type="date" id="checkin" name="checkin" required>
+        <br><br>
 
-</table>
+        <label for="checkout">Check-out Date:</label>
+        <input type="date" id="checkout" name="checkout" required>
+        <br><br>
+
+        <!-- Room Selection -->
+        <h2>Room Details</h2>
+
+        <label for="room">Room Type:</label>
+
+        <select id="room" name="room" required>
+            <option value="">Select Room Type</option>
+            <option value="single">Single Room</option>
+            <option value="double">Double Room</option>
+            <option value="deluxe">Deluxe Room</option>
+            <option value="suite">Suite</option>
+        </select>
+
+        <br><br>
+
+        <label for="guests">Number of Guests:</label>
+        <input type="number" id="guests" name="guests"
+               min="1" max="10" value="1" required>
+        <br><br>
+
+        <!-- Special Requests -->
+        <h2>Special Requests</h2>
+
+        <label for="requests">Enter your requests:</label>
+        <br>
+
+        <textarea id="requests" name="requests"
+                  rows="4" cols="40"
+                  placeholder="Write your special requests here">
+        </textarea>
+
+        <br><br>
+
+        <!-- Form Buttons -->
+        <input type="submit" value="Book Now">
+        <input type="reset" value="Reset Form">
+
+    </form>
 
 </body>
 </html>
