@@ -4,9 +4,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Responsive Product Grid</title>
+    <title>Experiment 09 - Responsive Product Grid</title>
 
     <style>
+        /* Basic Styling */
+        * {
+            box-sizing: border-box;
+        }
+
         body {
             font-family: Arial, sans-serif;
             margin: 0;
@@ -16,7 +21,7 @@
 
         h2 {
             text-align: center;
-            margin-bottom: 20px;
+            margin-bottom: 25px;
         }
 
         /* Product Grid */
@@ -24,17 +29,25 @@
             display: grid;
             grid-template-columns: repeat(4, 1fr);
             gap: 20px;
+            max-width: 1200px;
+            margin: auto;
         }
 
         /* Product Card */
         .card {
             background: #fff;
             border-radius: 8px;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
             padding: 16px;
             text-align: center;
+            transition: transform 0.3s;
         }
 
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        /* Product Image */
         .card img {
             width: 100%;
             height: 150px;
@@ -43,6 +56,7 @@
             margin-bottom: 10px;
         }
 
+        /* Product Details */
         .card h3 {
             font-size: 18px;
             margin: 8px 0;
@@ -51,7 +65,7 @@
         .card p {
             font-size: 14px;
             color: #555;
-            margin: 4px 0;
+            margin: 6px 0;
         }
 
         .price {
@@ -59,15 +73,19 @@
             color: #007bff;
         }
 
-        /* Tablet */
+        /* Tablet View */
         @media (max-width: 1024px) {
             .grid {
                 grid-template-columns: repeat(2, 1fr);
             }
         }
 
-        /* Mobile */
+        /* Mobile View */
         @media (max-width: 600px) {
+            body {
+                padding: 12px;
+            }
+
             .grid {
                 grid-template-columns: 1fr;
             }
@@ -77,40 +95,47 @@
 
 <body>
 
-<h2>Responsive Product Grid</h2>
+    <h2>Responsive Product Grid</h2>
 
-<div class="grid">
+    <main class="grid">
 
-    <div class="card">
-        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSprXGuS8U0I4PSX0DAzeuLNfn3a2cHA-pJJqdbrEz7Eg&s=10" alt="Product 1">
-        <h3>Product 1</h3>
-        <p>High-quality item with great features.</p>
-        <p class="price">₹499</p>
-    </div>
+        <article class="card">
+            <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSprXGuS8U0I4PSX0DAzeuLNfn3a2cHA-pJJqdbrEz7Eg&s=10"
+                alt="Product 1">
+            <h3>Product 1</h3>
+            <p>High-quality item with great features.</p>
+            <p class="price">₹499</p>
+        </article>
 
-    <div class="card">
-        <img src="https://www.mystore.in/s/62ea2c599d1398fa16dbae0a/g/5662d925658b4f7c8437b1aedd26afdf/81rpkmtkvwl-sl1500--1024x1024.jpeg" alt="Product 2">
-        
-        <h3>Product 2</h3>
-        <p>Durable and stylish for daily use.</p>
-        <p class="price">₹799</p>
-    </div>
+        <article class="card">
+            <img
+                src="https://www.mystore.in/s/62ea2c599d1398fa16dbae0a/g/5662d925658b4f7c8437b1aedd26afdf/81rpkmtkvwl-sl1500--1024x1024.jpeg"
+                alt="Product 2">
+            <h3>Product 2</h3>
+            <p>Durable and stylish for daily use.</p>
+            <p class="price">₹799</p>
+        </article>
 
-    <div class="card">
-        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZI3QBx4dSn6ambu-qpA92WZLHNi0A9Nd23TILAqSg1g&s=10">
-        <h3>Product 3</h3>
-        <p>Lightweight and comfortable.</p>
-        <p class="price">₹1,299</p>
-    </div>
+        <article class="card">
+            <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZI3QBx4dSn6ambu-qpA92WZLHNi0A9Nd23TILAqSg1g&s=10"
+                alt="Product 3">
+            <h3>Product 3</h3>
+            <p>Lightweight and comfortable.</p>
+            <p class="price">₹1,299</p>
+        </article>
 
-    <div class="card">
-        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnT5V3XOl61HVyvozBqNdnekJcsGtO6Rya7ZVtaf9m5w&s=10" alt="Product 4">
-        <h3>Product 4</h3>
-        <p>Trendy design with premium quality.</p>
-        <p class="price">₹999</p>
-    </div>
+        <article class="card">
+            <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnT5V3XOl61HVyvozBqNdnekJcsGtO6Rya7ZVtaf9m5w&s=10"
+                alt="Product 4">
+            <h3>Product 4</h3>
+            <p>Trendy design with premium quality.</p>
+            <p class="price">₹999</p>
+        </article>
 
-</div>
+    </main>
 
 </body>
 </html>
