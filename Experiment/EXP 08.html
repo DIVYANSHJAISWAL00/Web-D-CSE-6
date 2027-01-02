@@ -4,9 +4,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Flexbox Student Profile Card</title>
+
+    <title>Experiment 08 - Flexbox Student Profile Cards</title>
 
     <style>
+        /* Basic Page Styling */
+        * {
+            box-sizing: border-box;
+        }
+
         body {
             font-family: Arial, sans-serif;
             margin: 20px;
@@ -15,8 +21,10 @@
 
         h2 {
             text-align: center;
+            margin-bottom: 25px;
         }
 
+        /* Flexbox Container */
         .container {
             display: flex;
             flex-direction: row;
@@ -26,15 +34,22 @@
             flex-wrap: wrap;
         }
 
+        /* Student Card */
         .card {
             background: #fff;
             border-radius: 8px;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
             width: 220px;
             text-align: center;
-            padding: 16px;
+            padding: 20px;
+            transition: transform 0.3s;
         }
 
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        /* Avatar */
         .avatar {
             width: 70px;
             height: 70px;
@@ -48,50 +63,64 @@
             margin: 0 auto 12px;
         }
 
+        /* Student Details */
         .name {
             font-weight: bold;
             font-size: 18px;
+            margin-bottom: 8px;
         }
 
         .detail {
             font-size: 14px;
             color: #555;
-            margin: 2px 0;
+            margin: 5px 0;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 500px) {
+            .container {
+                flex-direction: column;
+            }
+
+            .card {
+                width: 100%;
+                max-width: 300px;
+            }
         }
     </style>
 </head>
 
 <body>
 
-<h2>Student Profile Cards</h2>
+    <h2>Student Profile Cards</h2>
 
-<div class="container">
+    <main class="container">
 
-    <div class="card">
-        <div class="avatar">JK</div>
-        <div class="name">Ajeet Kumar</div>
-        <div class="detail">B.Tech - CSE</div>
-        <div class="detail">Roll No: 21CS1007</div>
-        <div class="detail">1st Year</div>
-    </div>
+        <section class="card">
+            <div class="avatar">JK</div>
+            <div class="name">Jeet Kumar</div>
+            <div class="detail">B.Tech - CSE</div>
+            <div class="detail">Roll No: 21CS1007</div>
+            <div class="detail">1st Year</div>
+        </section>
 
-    <div class="card">
-        <div class="avatar">AR</div>
-        <div class="name">Asha Rani</div>
-        <div class="detail">B.Tech - IT</div>
-        <div class="detail">Roll No: 21IT1012</div>
-        <div class="detail">1st Year</div>
-    </div>
+        <section class="card">
+            <div class="avatar">AR</div>
+            <div class="name">Asha Rani</div>
+            <div class="detail">B.Tech - IT</div>
+            <div class="detail">Roll No: 21IT1012</div>
+            <div class="detail">1st Year</div>
+        </section>
 
-    <div class="card">
-        <div class="avatar">RK</div>
-        <div class="name">Rohit Kumar</div>
-        <div class="detail">B.Tech - ECE</div>
-        <div class="detail">Roll No: 21EC1009</div>
-        <div class="detail">1st Year</div>
-    </div>
+        <section class="card">
+            <div class="avatar">RK</div>
+            <div class="name">Rohit Kumar</div>
+            <div class="detail">B.Tech - ECE</div>
+            <div class="detail">Roll No: 21EC1009</div>
+            <div class="detail">1st Year</div>
+        </section>
 
-</div>
+    </main>
 
 </body>
 </html>
